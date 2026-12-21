@@ -127,3 +127,14 @@ prisma/           the database shape
 ```
 
 See **`ARCHITECTURE.md`** for the interfaces and every production seam.
+
+---
+
+## License
+
+**Apache License 2.0** — see [`LICENSE`](LICENSE).
+
+Copyright 2026 Sovereign Inbox contributors.
+
+The code (including the synthetic sample data) is released under Apache-2.0.
+The "Sovereign Inbox" name is not covered by the license.
